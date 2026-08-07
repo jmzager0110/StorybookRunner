@@ -1,0 +1,31 @@
+{
+  "name": "storybookrunner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:storybook": "rm -f utils/storybook/storybook-inventory.md && npx playwright test tests/storybook.spec.ts --project=chromium",
+    "test:storybook:all": "rm -f utils/storybook/storybook-inventory.md && npx playwright test tests/storybook.spec.ts",
+    "test:storybook:update": "rm -f utils/storybook/storybook-inventory.md && npx playwright test tests/storybook/storybook.spec.ts --update-snapshots"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmzager0110/StorybookRunner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jmzager0110/StorybookRunner/issues"
+  },
+  "homepage": "https://github.com/jmzager0110/StorybookRunner#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0"
+  },
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2"
+  }
+}
